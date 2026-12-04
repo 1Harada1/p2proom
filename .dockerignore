@@ -1,0 +1,10 @@
+# directories
+.git/
+**/bin/
+**/obj/
+**/out/
+
+# files
+fly.toml
+Dockerfile*
+**/*.md
